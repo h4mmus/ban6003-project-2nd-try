@@ -1,0 +1,6 @@
+column_name,description,source table,transformation_or_derivation,notes_or_concerns
+movieId,Numeric value attached to a movie as an identifier,ratings,Used as part of the route-level grouping key,The main connection between the two tables.
+title,The offical name for the film,movies_metadata,Joined from metadata,No duplicate titles found. Keep checking just in case.
+vote_count,Number of votes counted for a movie,movies_metadata,Joined from metadata,"Vote counts vary, be cautionary about using it without a limiter"
+primary_genre,Primary genre of the movie,movies_metadata,Joined from metadata,Movies could have more genres attached to it
+avg_rating,Average rating for a movie,ratings,Took all ratings for each movie and averaged them,"Currently NaN, needs to be looked into"
